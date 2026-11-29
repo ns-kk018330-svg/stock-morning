@@ -1,0 +1,3 @@
+﻿# StockMorning.ps1 の出力(毎朝更新される)
+stock_history.csv
+stock_report.html

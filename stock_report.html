@@ -1,0 +1,67 @@
+﻿<!DOCTYPE html><html lang='ja'><head><meta charset='utf-8'><title>今朝の株価</title>
+<style>
+body{font-family:'Yu Gothic UI','Meiryo',sans-serif;background:#f5f6f8;color:#222;margin:0;padding:32px}
+h1{font-size:20px;margin:0 0 4px} .sub{color:#666;font-size:13px;margin-bottom:24px}
+.grid{display:flex;gap:16px;flex-wrap:wrap}
+.card{background:#fff;border-radius:10px;padding:18px 20px;width:300px;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.name{font-weight:600} .name span{color:#888;font-weight:400;font-size:12px}
+.price{font-size:28px;font-weight:700;margin:8px 0 4px;font-variant-numeric:tabular-nums} .price small{font-size:14px;font-weight:400}
+.chg{font-size:14px;font-variant-numeric:tabular-nums;margin:2px 0} .lbl{display:inline-block;width:48px;color:#888;font-size:12px}
+.up{color:#d1242f} .down{color:#1a7f37} .flat{color:#666}
+.spark{margin:12px 0 6px}
+table{width:100%;border-collapse:collapse;font-size:13px;font-variant-numeric:tabular-nums}
+th{color:#888;font-weight:400;font-size:11px;text-align:left;border-bottom:1px solid #eee;padding:4px 2px}
+td{padding:4px 2px;border-bottom:1px solid #f3f3f3} .num{text-align:right}
+.meta{color:#888;font-size:11px;margin-top:8px} .err{color:#d1242f;margin-top:8px}
+</style></head><body>
+<h1>今朝の株価 ・ 過去1週間の推移</h1><div class='sub'>2026年11月29日 15:25 取得 ・ 直近5営業日の終値 ・ データ: Yahoo Finance(遅延あり)</div>
+<div class='grid'>
+<div class='card'>
+  <div class='name'>ソフトバンク <span>9434</span></div>
+  <div class='price'>234.3<small> 円</small></div>
+  <div class='chg'><span class='lbl'>前日比</span> <span class=''>-0.5 (-0.21%)</span></div>
+  <div class='chg'><span class='lbl'>週間</span> <span class=''>-13.1 (-5.30%)</span></div>
+  <div class='spark '><svg width='100%' height='48' viewBox='0 0 240 48' preserveAspectRatio='none'><polyline fill='none' stroke='currentColor' stroke-width='1.8' points='4.0,4.0 62.0,28.9 120.0,29.3 178.0,42.0 236.0,44.0'/><circle cx='4.0' cy='4.0' r='2.5' fill='currentColor'/><circle cx='62.0' cy='28.9' r='2.5' fill='currentColor'/><circle cx='120.0' cy='29.3' r='2.5' fill='currentColor'/><circle cx='178.0' cy='42.0' r='2.5' fill='currentColor'/><circle cx='236.0' cy='44.0' r='2.5' fill='currentColor'/></svg></div>
+  <table><thead><tr><th>日付</th><th class='num'>終値</th><th class='num'>前日比</th><th class='num'>騰落率</th></tr></thead>
+  <tbody>
+<tr><td>11/20(金)</td><td class='num'>244.1</td><td class='num '>-3.3</td><td class='num '>-1.33%</td></tr>
+<tr><td>11/24(火)</td><td class='num'>238.0</td><td class='num '>-6.1</td><td class='num '>-2.50%</td></tr>
+<tr><td>11/25(水)</td><td class='num'>237.9</td><td class='num '>-0.1</td><td class='num '>-0.04%</td></tr>
+<tr><td>11/26(木)</td><td class='num'>234.8</td><td class='num '>-3.1</td><td class='num '>-1.30%</td></tr>
+<tr><td>11/27(金)</td><td class='num'>234.3</td><td class='num '>-0.5</td><td class='num '>-0.21%</td></tr>
+  </tbody></table>
+  <div class='meta'>11/27 15:30 時点</div>
+</div>
+<div class='card'>
+  <div class='name'>アドバンテスト <span>6857</span></div>
+  <div class='price'>26,585.0<small> 円</small></div>
+  <div class='chg'><span class='lbl'>前日比</span> <span class=''>+1,755.0 (+7.07%)</span></div>
+  <div class='chg'><span class='lbl'>週間</span> <span class=''>-460.0 (-1.70%)</span></div>
+  <div class='spark '><svg width='100%' height='48' viewBox='0 0 240 48' preserveAspectRatio='none'><polyline fill='none' stroke='currentColor' stroke-width='1.8' points='4.0,38.2 62.0,4.0 120.0,44.0 178.0,31.7 236.0,11.8'/><circle cx='4.0' cy='38.2' r='2.5' fill='currentColor'/><circle cx='62.0' cy='4.0' r='2.5' fill='currentColor'/><circle cx='120.0' cy='44.0' r='2.5' fill='currentColor'/><circle cx='178.0' cy='31.7' r='2.5' fill='currentColor'/><circle cx='236.0' cy='11.8' r='2.5' fill='currentColor'/></svg></div>
+  <table><thead><tr><th>日付</th><th class='num'>終値</th><th class='num'>前日比</th><th class='num'>騰落率</th></tr></thead>
+  <tbody>
+<tr><td>11/20(金)</td><td class='num'>24,255.0</td><td class='num '>-2,790.0</td><td class='num '>-10.32%</td></tr>
+<tr><td>11/24(火)</td><td class='num'>27,275.0</td><td class='num '>+3,020.0</td><td class='num '>+12.45%</td></tr>
+<tr><td>11/25(水)</td><td class='num'>23,745.0</td><td class='num '>-3,530.0</td><td class='num '>-12.94%</td></tr>
+<tr><td>11/26(木)</td><td class='num'>24,830.0</td><td class='num '>+1,085.0</td><td class='num '>+4.57%</td></tr>
+<tr><td>11/27(金)</td><td class='num'>26,585.0</td><td class='num '>+1,755.0</td><td class='num '>+7.07%</td></tr>
+  </tbody></table>
+  <div class='meta'>11/27 15:30 時点</div>
+</div>
+<div class='card'>
+  <div class='name'>東京エレクトロン <span>8035</span></div>
+  <div class='price'>8,220.0<small> 円</small></div>
+  <div class='chg'><span class='lbl'>前日比</span> <span class=''>+349.0 (+4.43%)</span></div>
+  <div class='chg'><span class='lbl'>週間</span> <span class=''>-720.0 (-8.05%)</span></div>
+  <div class='spark '><svg width='100%' height='48' viewBox='0 0 240 48' preserveAspectRatio='none'><polyline fill='none' stroke='currentColor' stroke-width='1.8' points='4.0,26.7 62.0,4.0 120.0,44.0 178.0,42.4 236.0,29.9'/><circle cx='4.0' cy='26.7' r='2.5' fill='currentColor'/><circle cx='62.0' cy='4.0' r='2.5' fill='currentColor'/><circle cx='120.0' cy='44.0' r='2.5' fill='currentColor'/><circle cx='178.0' cy='42.4' r='2.5' fill='currentColor'/><circle cx='236.0' cy='29.9' r='2.5' fill='currentColor'/></svg></div>
+  <table><thead><tr><th>日付</th><th class='num'>終値</th><th class='num'>前日比</th><th class='num'>騰落率</th></tr></thead>
+  <tbody>
+<tr><td>11/20(金)</td><td class='num'>8,309.0</td><td class='num '>-631.0</td><td class='num '>-7.06%</td></tr>
+<tr><td>11/24(火)</td><td class='num'>8,946.0</td><td class='num '>+637.0</td><td class='num '>+7.67%</td></tr>
+<tr><td>11/25(水)</td><td class='num'>7,825.0</td><td class='num '>-1,121.0</td><td class='num '>-12.53%</td></tr>
+<tr><td>11/26(木)</td><td class='num'>7,871.0</td><td class='num '>+46.0</td><td class='num '>+0.59%</td></tr>
+<tr><td>11/27(金)</td><td class='num'>8,220.0</td><td class='num '>+349.0</td><td class='num '>+4.43%</td></tr>
+  </tbody></table>
+  <div class='meta'>11/27 15:30 時点</div>
+</div>
+</div></body></html>
